@@ -133,63 +133,6 @@ except Exception as e:
     print('         Falling back to hardcoded mappings if available')
 
 
-# Function to collect S3 paths for all identifiers (for reporting, not filtering)
-# COMMENTED OUT - S3 path collection disabled for performance
-# def get_s3_paths_for_identifiers():
-#     """
-#     Scans S3 bucket to map identifiers to their actual S3 folder paths.
-#     This is used for reporting actual S3 locations, not for filtering.
-#     Returns a dict mapping identifier to actual S3 folder path.
-#     """
-#     s3_bucket = os.getenv("S3_BUCKET")
-#     
-#     if not s3_bucket:
-#         print("DEBUG: S3_BUCKET not set, cannot collect S3 paths")
-#         return {}
-#     
-#     # Scan entire bucket (or with prefix if set)
-#     s3_prefix = os.getenv("S3_PREFIX", "")
-#     print(f'DEBUG: Scanning S3 bucket "{s3_bucket}" to collect actual paths...')
-#     
-#     try:
-#         s3_client = boto3.client('s3', region_name=env["REGION"])
-#         paginator = s3_client.get_paginator('list_objects_v2')
-#         
-#         s3_paths_map = {}  # Map identifier -> actual S3 folder path
-#         object_count = 0
-#         
-#         if s3_prefix:
-#             pages = paginator.paginate(Bucket=s3_bucket, Prefix=s3_prefix)
-#         else:
-#             pages = paginator.paginate(Bucket=s3_bucket)
-#         
-#         for page in pages:
-#             for obj in page.get('Contents', []):
-#                 object_count += 1
-#                 key = obj['Key']
-#                 
-#                 # Split key into parts
-#                 path_parts = key.split('/')
-#                 
-#                 # Look for 'Access' folder in path (typical structure)
-#                 if len(path_parts) >= 3 and 'Access' in path_parts:
-#                     access_index = path_parts.index('Access')
-#                     if access_index > 0:
-#                         # The folder right before 'Access' is the identifier
-#                         identifier = path_parts[access_index - 1]
-#                         if identifier:
-#                             # Store the actual S3 folder path for this identifier
-#                             folder_path = '/'.join(path_parts[:access_index])
-#                             s3_full_path = f"s3://{s3_bucket}/{folder_path}/"
-#                             s3_paths_map[identifier] = s3_full_path
-#         
-#         print(f'DEBUG: Scanned {object_count} S3 objects, found {len(s3_paths_map)} identifiers with S3 paths')
-#         return s3_paths_map
-#         
-#     except Exception as e:
-#         print(f'ERROR: Failed to scan S3 bucket for paths: {e}')
-#         return {}
-
 
 # Function to get federated identifiers from S3 (for filtering)
 def get_federated_identifiers_from_s3():
@@ -415,33 +358,6 @@ def clean_text_for_xml(text):
     text_str = text_str.replace("\\'", "'")
     
     return text_str
-
-def is_likely_date(s):
-    # Accepts YYYY-MM-DD, YYYY-MM, YYYY/MM/DD, YYYY/MM, or 4-digit year
-    s = s.strip()
-    if len(s) == 4 and s.isdigit():
-        return True
-    try:
-        datetime.strptime(s, "%Y-%m-%d")
-        return True
-    except Exception:
-        pass
-    try:
-        datetime.strptime(s, "%Y-%m")
-        return True
-    except Exception:
-        pass
-    try:
-        datetime.strptime(s, "%Y/%m/%d")
-        return True
-    except Exception:
-        pass
-    try:
-        datetime.strptime(s, "%Y/%m")
-        return True
-    except Exception:
-        pass
-    return False
 
 def build_xml(item):
     """

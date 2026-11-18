@@ -20,24 +20,59 @@ unique_collection_folders_20250930_121022.txt
 unique_collection_folders_20250930_121207.txt
 
 # Ignore the following collections
-newman-lib-aerial-photos
-biddle-james-collection/
-christiansburg*/
-charlie-brouwer-collection/
+newman-lib-aerial-collection/
 dh80/
-egg/
-horse-teeth-clacker/
-lois-davidson-gottlieb-collection/
-Ms*
+hokies-at-home-covid19/
+# Top-level Ms folders only. (Plain "Ms*" also matched file names like
+# Ms2021-048_12_027_001.xml inside allowed folders, so they were never sent.)
+/Ms*/
 podcast/
-prader-willi/
 test*/
-tin-horn/
-va-agr-mech-college-catalog/
-va-md-vet-med/
-vt-course-catalog/
 
 # Do not ignore the following collections
+# Approved 2026-11-17 (colleague; Alex for CIDA and Charlie Brouwer)
+!biddle-james-collection/
+!blacksburg-campus-photographs/
+!charlie-brouwer-collection/
+!christiansburg*/
+!costume/
+!egg/
+!herbert-e-valentine-scrapbook/
+!horse-teeth-clacker/
+!prader-willi/
+!rick-boucher-papers/
+!roanoke-appalachian-trail-club-records/
+!silas-stepp-letters/
+!tin-horn/
+!va-agr-mech-college-catalog/
+!vt-course-catalog/
+!vt-geosciences-museum/
+# International Archive of Women in Architecture: approved for DPLA 2026-11-18
+!a-jane-duncombe-architectural-collection/
+!alberta-pfeiffer-architectural-collection/
+!dorothee-stelzer-king-architectural-collection/
+!dorothy-alexander-architectural-collection/
+!e-maria-roth-architectural-collection/
+!elsa-leviseur-architectural-collection/
+!jean-linden-young-papers/
+!l-jane-hastings-architectural-papers/
+!liane-zimbler-architectural-collection/
+!lilia-sofer-skala-student-portfolio/
+!lois-davidson-gottlieb-collection/
+!lorraine-rudoff-architectural-collection/
+!m-rosaria-piomelli-architectural-papers/
+!marcia-feuerstein-architectural-collection/
+!margaret-peggy-cochrane-architectural-collection/
+!marie-louise-laleyan-architectural-collection/
+!martha-bil-manevich-architectural-collection/
+!martha-j-crawford-design-papers/
+!melita-rodeck-architectural-collection/
+!milka-t-bliznakov-papers-and-architectural-drawings/
+!olive-chadeayne-architectural-collection/
+!paula-treder-architectural-collection/
+!vera-jansone-drawings/
+!womens-development-corporation-records/
+# Already on DPLA
 !barter/
 !blacksburg-high-school/
 !crewe/
@@ -81,6 +116,7 @@ unique_collection_folders_*.txt
 error_log.txt
 
 #Ignore analysis codes
+build_dpla_tracker.py
 update_archive_dates_from_csv.py
 dynamodb_column_uniques.py
 analyze_display_date_formats.py

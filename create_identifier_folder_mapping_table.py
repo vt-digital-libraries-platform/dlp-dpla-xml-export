@@ -45,6 +45,41 @@ MAPPINGS = [
     ("WSMITH",    "wsmithclass"),
     ("BCVST",     "biddle-james-collection"),
     ("CBCST",     "charlie-brouwer-collection"),
+    ("CBC",       "charlie-brouwer-collection"),   # cbc006001-003 don't start with cbcst
+    ("COST",      "costume"),                        # Historic Costume and Textile
+    ("vtgc",      "vt-geosciences-museum"),          # Museum of Geosciences
+    ("campus",    "blacksburg-campus-photographs"),  # Blacksburg Campus Photographs
+    ("Ms1992_020", "silas-stepp-letters"),           # Silas H. Stepp Letters
+    ("Ms2020-004", "hokies-at-home-covid19"),         # Hokies @ Home: COVID-19 (held back in .gitignore)
+    # International Archive of Women in Architecture (IAWA). Not sent to DPLA; all held back in .gitignore.
+    # Folder = collection title without dates/Ms number. Added 2026-11-17.
+    ("Ms1992_028",  "melita-rodeck-architectural-collection"),
+    ("Ms2013_090",  "marie-louise-laleyan-architectural-collection"),
+    ("Ms2013_088",  "margaret-peggy-cochrane-architectural-collection"),
+    ("Ms1990_057",  "olive-chadeayne-architectural-collection"),
+    ("Ms2004_004",  "l-jane-hastings-architectural-papers"),
+    ("Ms2005_002",  "paula-treder-architectural-collection"),
+    ("Ms2013_023",  "dorothee-stelzer-king-architectural-collection"),
+    ("Ms1994_016",  "martha-j-crawford-design-papers"),
+    ("Ms1998_022",  "jean-linden-young-papers"),
+    ("Ms2007_009",  "e-maria-roth-architectural-collection"),
+    ("Ms1990_025",  "lorraine-rudoff-architectural-collection"),
+    ("Ms1988_017",  "alberta-pfeiffer-architectural-collection"),
+    ("Ms1988_005",  "liane-zimbler-architectural-collection"),   # collection record says Ms1998_005 (typo)
+    ("Ms1990_007",  "elsa-leviseur-architectural-collection"),
+    ("Ms2008_089",  "dorothy-alexander-architectural-collection"),
+    ("Ms2001_026",  "vera-jansone-drawings"),
+    ("Ms1991_025",  "milka-t-bliznakov-papers-and-architectural-drawings"),
+    # Ms2016-012: item identifiers are just "BoxN_FolderN_..." (no collection number). Fix identifiers if possible.
+    ("Box1_Folder", "womens-development-corporation-records"),
+    ("Box2_Folder", "womens-development-corporation-records"),
+    ("Box3_Folder", "womens-development-corporation-records"),
+    # Older IAWA collections: one folder per collection (per-box folders merged 2026-11-18)
+    ("Ms1995_007", "m-rosaria-piomelli-architectural-papers"),
+    ("Ms2007_007", "marcia-feuerstein-architectural-collection"),
+    ("Ms2002_004", "a-jane-duncombe-architectural-collection"),
+    ("Ms2003_015", "lilia-sofer-skala-student-portfolio"),
+    ("Ms2013_059", "martha-bil-manevich-architectural-collection"),
     ("AERST",     "newman-lib-aerial-collection"),
     ("CVM",       "va-md-vet-med"),
     # MS collections: each identifier maps to itself as the folder name
@@ -173,15 +208,15 @@ MAPPINGS = [
     ("Ms1994_016_Crawford_Ms1994_016_Folder9",                                  "Ms1994_016_Crawford_Ms1994_016_Folder9"),
     ("Ms1994_016_Crawford",                                                     "Ms1994_016_Crawford"),
     # Ms1995
-    ("Ms1995-027",                                                              "Ms1995-027"),
-    ("Ms1995_007_B001",                                                         "Ms1995_007_B001"),
-    ("Ms1995_007_B003",                                                         "Ms1995_007_B003"),
-    ("Ms1995_007_F001",                                                         "Ms1995_007_F001"),
-    ("Ms1995_007_F002",                                                         "Ms1995_007_F002"),
-    ("Ms1995_007_F003",                                                         "Ms1995_007_F003"),
-    ("Ms1995_007_F004",                                                         "Ms1995_007_F004"),
-    ("Ms1995_007_F005",                                                         "Ms1995_007_F005"),
-    ("Ms1995_007_Piomelli",                                                     "Ms1995_007_Piomelli"),
+    ("Ms1995-027",                                                              "herbert-e-valentine-scrapbook"),  # renamed 2026-11-18
+    ("Ms1995_007_B001",                                                         "m-rosaria-piomelli-architectural-papers"),  # was "Ms1995_007_B001", changed 2026-11-18
+    ("Ms1995_007_B003",                                                         "m-rosaria-piomelli-architectural-papers"),  # was "Ms1995_007_B003", changed 2026-11-18
+    ("Ms1995_007_F001",                                                         "m-rosaria-piomelli-architectural-papers"),  # was "Ms1995_007_F001", changed 2026-11-18
+    ("Ms1995_007_F002",                                                         "m-rosaria-piomelli-architectural-papers"),  # was "Ms1995_007_F002", changed 2026-11-18
+    ("Ms1995_007_F003",                                                         "m-rosaria-piomelli-architectural-papers"),  # was "Ms1995_007_F003", changed 2026-11-18
+    ("Ms1995_007_F004",                                                         "m-rosaria-piomelli-architectural-papers"),  # was "Ms1995_007_F004", changed 2026-11-18
+    ("Ms1995_007_F005",                                                         "m-rosaria-piomelli-architectural-papers"),  # was "Ms1995_007_F005", changed 2026-11-18
+    ("Ms1995_007_Piomelli",                                                     "m-rosaria-piomelli-architectural-papers"),  # was "Ms1995_007_Piomelli", changed 2026-11-18
     # Ms1997
     ("Ms1997_003_Gottlieb_Box2_Folder1",                                        "Ms1997_003_Gottlieb_Box2_Folder1"),
     ("Ms1997_003_Gottlieb_Box2_Folder10",                                       "Ms1997_003_Gottlieb_Box2_Folder10"),
@@ -323,26 +358,26 @@ MAPPINGS = [
     # Ms2001
     ("Ms2001_026_Jansone",                                                      "Ms2001_026_Jansone"),
     # Ms2002
-    ("Ms2002_004_Duncombe",                                                     "Ms2002_004_Duncombe"),
-    ("Ms2002_004_F001",                                                         "Ms2002_004_F001"),
-    ("Ms2002_004_F002",                                                         "Ms2002_004_F002"),
-    ("Ms2002_004_F003",                                                         "Ms2002_004_F003"),
-    ("Ms2002_004_F004",                                                         "Ms2002_004_F004"),
+    ("Ms2002_004_Duncombe",                                                     "a-jane-duncombe-architectural-collection"),  # was "Ms2002_004_Duncombe", changed 2026-11-18
+    ("Ms2002_004_F001",                                                         "a-jane-duncombe-architectural-collection"),  # was "Ms2002_004_F001", changed 2026-11-18
+    ("Ms2002_004_F002",                                                         "a-jane-duncombe-architectural-collection"),  # was "Ms2002_004_F002", changed 2026-11-18
+    ("Ms2002_004_F003",                                                         "a-jane-duncombe-architectural-collection"),  # was "Ms2002_004_F003", changed 2026-11-18
+    ("Ms2002_004_F004",                                                         "a-jane-duncombe-architectural-collection"),  # was "Ms2002_004_F004", changed 2026-11-18
     # Ms2003
-    ("Ms2003_015_F001",                                                         "Ms2003_015_F001"),
-    ("Ms2003_015_F002",                                                         "Ms2003_015_F002"),
-    ("Ms2003_015_F003",                                                         "Ms2003_015_F003"),
-    ("Ms2003_015_F004",                                                         "Ms2003_015_F004"),
-    ("Ms2003_015_F005",                                                         "Ms2003_015_F005"),
-    ("Ms2003_015_F006",                                                         "Ms2003_015_F006"),
-    ("Ms2003_015_F007",                                                         "Ms2003_015_F007"),
-    ("Ms2003_015_F008",                                                         "Ms2003_015_F008"),
-    ("Ms2003_015_F009",                                                         "Ms2003_015_F009"),
-    ("Ms2003_015_F010",                                                         "Ms2003_015_F010"),
-    ("Ms2003_015_F011",                                                         "Ms2003_015_F011"),
-    ("Ms2003_015_F012",                                                         "Ms2003_015_F012"),
-    ("Ms2003_015_F013",                                                         "Ms2003_015_F013"),
-    ("Ms2003_015_Skala",                                                        "Ms2003_015_Skala"),
+    ("Ms2003_015_F001",                                                         "lilia-sofer-skala-student-portfolio"),  # was "Ms2003_015_F001", changed 2026-11-18
+    ("Ms2003_015_F002",                                                         "lilia-sofer-skala-student-portfolio"),  # was "Ms2003_015_F002", changed 2026-11-18
+    ("Ms2003_015_F003",                                                         "lilia-sofer-skala-student-portfolio"),  # was "Ms2003_015_F003", changed 2026-11-18
+    ("Ms2003_015_F004",                                                         "lilia-sofer-skala-student-portfolio"),  # was "Ms2003_015_F004", changed 2026-11-18
+    ("Ms2003_015_F005",                                                         "lilia-sofer-skala-student-portfolio"),  # was "Ms2003_015_F005", changed 2026-11-18
+    ("Ms2003_015_F006",                                                         "lilia-sofer-skala-student-portfolio"),  # was "Ms2003_015_F006", changed 2026-11-18
+    ("Ms2003_015_F007",                                                         "lilia-sofer-skala-student-portfolio"),  # was "Ms2003_015_F007", changed 2026-11-18
+    ("Ms2003_015_F008",                                                         "lilia-sofer-skala-student-portfolio"),  # was "Ms2003_015_F008", changed 2026-11-18
+    ("Ms2003_015_F009",                                                         "lilia-sofer-skala-student-portfolio"),  # was "Ms2003_015_F009", changed 2026-11-18
+    ("Ms2003_015_F010",                                                         "lilia-sofer-skala-student-portfolio"),  # was "Ms2003_015_F010", changed 2026-11-18
+    ("Ms2003_015_F011",                                                         "lilia-sofer-skala-student-portfolio"),  # was "Ms2003_015_F011", changed 2026-11-18
+    ("Ms2003_015_F012",                                                         "lilia-sofer-skala-student-portfolio"),  # was "Ms2003_015_F012", changed 2026-11-18
+    ("Ms2003_015_F013",                                                         "lilia-sofer-skala-student-portfolio"),  # was "Ms2003_015_F013", changed 2026-11-18
+    ("Ms2003_015_Skala",                                                        "lilia-sofer-skala-student-portfolio"),  # was "Ms2003_015_Skala", changed 2026-11-18
     ("Ms2003_018_Pettersen",                                                    "Ms2003_018_Pettersen"),
     # Ms2004
     ("Ms2004_004_Hastings",                                                     "Ms2004_004_Hastings"),
@@ -373,17 +408,17 @@ MAPPINGS = [
     # Ms2006
     ("Ms2006_010_Oneill",                                                       "Ms2006_010_Oneill"),
     # Ms2007
-    ("Ms2007_007_B001",                                                         "Ms2007_007_B001"),
-    ("Ms2007_007_B002",                                                         "Ms2007_007_B002"),
-    ("Ms2007_007_B003",                                                         "Ms2007_007_B003"),
-    ("Ms2007_007_F001",                                                         "Ms2007_007_F001"),
-    ("Ms2007_007_F002",                                                         "Ms2007_007_F002"),
-    ("Ms2007_007_F003",                                                         "Ms2007_007_F003"),
-    ("Ms2007_007_F004",                                                         "Ms2007_007_F004"),
-    ("Ms2007_007_F005",                                                         "Ms2007_007_F005"),
-    ("Ms2007_007_F006",                                                         "Ms2007_007_F006"),
-    ("Ms2007_007_Feuerstein",                                                   "Ms2007_007_Feuerstein"),
-    ("Ms2007_007_Johnson",                                                      "Ms2007_007_Johnson"),
+    ("Ms2007_007_B001",                                                         "marcia-feuerstein-architectural-collection"),  # was "Ms2007_007_B001", changed 2026-11-18
+    ("Ms2007_007_B002",                                                         "marcia-feuerstein-architectural-collection"),  # was "Ms2007_007_B002", changed 2026-11-18
+    ("Ms2007_007_B003",                                                         "marcia-feuerstein-architectural-collection"),  # was "Ms2007_007_B003", changed 2026-11-18
+    ("Ms2007_007_F001",                                                         "marcia-feuerstein-architectural-collection"),  # was "Ms2007_007_F001", changed 2026-11-18
+    ("Ms2007_007_F002",                                                         "marcia-feuerstein-architectural-collection"),  # was "Ms2007_007_F002", changed 2026-11-18
+    ("Ms2007_007_F003",                                                         "marcia-feuerstein-architectural-collection"),  # was "Ms2007_007_F003", changed 2026-11-18
+    ("Ms2007_007_F004",                                                         "marcia-feuerstein-architectural-collection"),  # was "Ms2007_007_F004", changed 2026-11-18
+    ("Ms2007_007_F005",                                                         "marcia-feuerstein-architectural-collection"),  # was "Ms2007_007_F005", changed 2026-11-18
+    ("Ms2007_007_F006",                                                         "marcia-feuerstein-architectural-collection"),  # was "Ms2007_007_F006", changed 2026-11-18
+    ("Ms2007_007_Feuerstein",                                                   "marcia-feuerstein-architectural-collection"),  # was "Ms2007_007_Feuerstein", changed 2026-11-18
+    ("Ms2007_007_Johnson",                                                      "marcia-feuerstein-architectural-collection"),  # was "Ms2007_007_Johnson", changed 2026-11-18
     ("Ms2007_009_Roth_Ms2007_009_Box1_Ms2007_009_Folder1",                      "Ms2007_009_Roth_Ms2007_009_Box1_Ms2007_009_Folder1"),
     ("Ms2007_009_Roth_Ms2007_009_Box1_Ms2007_009_Folder10",                     "Ms2007_009_Roth_Ms2007_009_Box1_Ms2007_009_Folder10"),
     ("Ms2007_009_Roth_Ms2007_009_Box1_Ms2007_009_Folder11",                     "Ms2007_009_Roth_Ms2007_009_Box1_Ms2007_009_Folder11"),
@@ -464,10 +499,10 @@ MAPPINGS = [
     ("Ms2013_023_King_Ms2013_023_Folder5",                                      "Ms2013_023_King_Ms2013_023_Folder5"),
     ("Ms2013_023_King_Ms2013_023_Folder6",                                      "Ms2013_023_King_Ms2013_023_Folder6"),
     ("Ms2013_023_King",                                                         "Ms2013_023_King"),
-    ("Ms2013_059_B001",                                                         "Ms2013_059_B001"),
-    ("Ms2013_059_F002",                                                         "Ms2013_059_F002"),
-    ("Ms2013_059_F003",                                                         "Ms2013_059_F003"),
-    ("Ms2013_059_Manevich",                                                     "Ms2013_059_Manevich"),
+    ("Ms2013_059_B001",                                                         "martha-bil-manevich-architectural-collection"),  # was "Ms2013_059_B001", changed 2026-11-18
+    ("Ms2013_059_F002",                                                         "martha-bil-manevich-architectural-collection"),  # was "Ms2013_059_F002", changed 2026-11-18
+    ("Ms2013_059_F003",                                                         "martha-bil-manevich-architectural-collection"),  # was "Ms2013_059_F003", changed 2026-11-18
+    ("Ms2013_059_Manevich",                                                     "martha-bil-manevich-architectural-collection"),  # was "Ms2013_059_Manevich", changed 2026-11-18
     ("Ms2013_088_Cochrane_Ms2013_088_Box1_Ms2013_088_B1_Folder1",               "Ms2013_088_Cochrane_Ms2013_088_Box1_Ms2013_088_B1_Folder1"),
     ("Ms2013_088_Cochrane_Ms2013_088_Box1_Ms2013_088_B1_Folder2",               "Ms2013_088_Cochrane_Ms2013_088_Box1_Ms2013_088_B1_Folder2"),
     ("Ms2013_088_Cochrane_Ms2013_088_Box1_Ms2013_088_B1_Folder3",               "Ms2013_088_Cochrane_Ms2013_088_Box1_Ms2013_088_B1_Folder3"),
@@ -493,9 +528,9 @@ MAPPINGS = [
     # Ms2016
     ("Ms2016_012_Womens_Development_Corp",                                      "Ms2016_012_Womens_Development_Corp"),
     # Ms2021
-    ("Ms2021-048",                                                              "Ms2021-048"),
+    ("Ms2021-048",                                                              "rick-boucher-papers"),  # renamed 2026-11-18
     # Ms2024
-    ("Ms2024-054",                                                              "Ms2024-054"),
+    ("Ms2024-054",                                                              "roanoke-appalachian-trail-club-records"),  # renamed 2026-11-18
     ("Ms2024-105",                                                              "Ms2024-105"),
 ]
 
